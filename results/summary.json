@@ -1,0 +1,120 @@
+{
+  "n_conversations": 90,
+  "repeats": 25,
+  "judges": [
+    "judge-a-strict",
+    "judge-b-lenient",
+    "judge-c-noisy"
+  ],
+  "metrics": [
+    "intent_resolution",
+    "tool_call_accuracy",
+    "task_adherence",
+    "relevance"
+  ],
+  "repeatability": {
+    "judge-a-strict": {
+      "flip_rate": 0.11177777777777778,
+      "mean_score_variance": 0.34936888888888884,
+      "flip_rate_by_metric": {
+        "intent_resolution": 0.1288888888888889,
+        "tool_call_accuracy": 0.09377777777777778,
+        "task_adherence": 0.08088888888888889,
+        "relevance": 0.14355555555555555
+      }
+    },
+    "judge-b-lenient": {
+      "flip_rate": 0.13555555555555554,
+      "mean_score_variance": 0.4391111111111111,
+      "flip_rate_by_metric": {
+        "intent_resolution": 0.15333333333333332,
+        "tool_call_accuracy": 0.12577777777777777,
+        "task_adherence": 0.10933333333333334,
+        "relevance": 0.1537777777777778
+      }
+    },
+    "judge-c-noisy": {
+      "flip_rate": 0.14622222222222223,
+      "mean_score_variance": 0.6304177777777777,
+      "flip_rate_by_metric": {
+        "intent_resolution": 0.1728888888888889,
+        "tool_call_accuracy": 0.12444444444444444,
+        "task_adherence": 0.10933333333333334,
+        "relevance": 0.17822222222222223
+      }
+    }
+  },
+  "inter_judge": {
+    "pairs": {
+      "judge-a-strict vs judge-b-lenient": {
+        "likert_agreement": 0.4166666666666667,
+        "binary_agreement": 0.775,
+        "cohens_kappa_binary": 0.5064764365516934
+      },
+      "judge-a-strict vs judge-c-noisy": {
+        "likert_agreement": 0.4111111111111111,
+        "binary_agreement": 0.788888888888889,
+        "cohens_kappa_binary": 0.5514896469557021
+      },
+      "judge-b-lenient vs judge-c-noisy": {
+        "likert_agreement": 0.42500000000000004,
+        "binary_agreement": 0.7749999999999999,
+        "cohens_kappa_binary": 0.47238821641075024
+      }
+    },
+    "mean_binary_agreement": 0.7796296296296297,
+    "mean_likert_agreement": 0.41759259259259257,
+    "fleiss_kappa_by_metric": {
+      "intent_resolution": 0.45999999999999985,
+      "tool_call_accuracy": 0.6172248803827748,
+      "task_adherence": 0.5446289569278671,
+      "relevance": 0.40280586450960526
+    }
+  },
+  "alignment": {
+    "by_metric": {
+      "intent_resolution": {
+        "binary_accuracy": 0.837037037037037,
+        "likert_exact_accuracy": 0.5555555555555557,
+        "objective": false
+      },
+      "tool_call_accuracy": {
+        "binary_accuracy": 0.8925925925925927,
+        "likert_exact_accuracy": 0.6518518518518518,
+        "objective": true
+      },
+      "task_adherence": {
+        "binary_accuracy": 0.8888888888888888,
+        "likert_exact_accuracy": 0.5814814814814815,
+        "objective": true
+      },
+      "relevance": {
+        "binary_accuracy": 0.8185185185185185,
+        "likert_exact_accuracy": 0.4407407407407407,
+        "objective": false
+      }
+    },
+    "objective_binary_accuracy": 0.8907407407407408,
+    "nuanced_binary_accuracy": 0.8277777777777777,
+    "ensemble_accuracy_ci95": [
+      0.8888888888888888,
+      0.9444444444444444
+    ]
+  },
+  "self_bias_likert_points": {
+    "judge-a-strict": 0.3346031746031746,
+    "judge-b-lenient": 0.3274074074074073,
+    "judge-c-noisy": 0.25936507936507947
+  },
+  "mitigations_binary_accuracy": {
+    "single_judge_single_run": 0.8805555555555555,
+    "binary_rubric_ensemble": 0.9583333333333335,
+    "likert_ensemble_majority": 0.9194444444444445,
+    "median_of_5_repeats": 0.9388888888888889,
+    "ensemble_plus_median5": 0.9583333333333334
+  },
+  "mitigations_flip_rate": {
+    "single_run": 0.11177777777777778,
+    "median_of_5": 0.061888888888888896
+  }
+}

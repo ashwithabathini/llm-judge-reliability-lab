@@ -1,0 +1,5 @@
+metric,objective,binary_accuracy,likert_exact_accuracy
+intent_resolution,False,0.837,0.5556
+tool_call_accuracy,True,0.8926,0.6519
+task_adherence,True,0.8889,0.5815
+relevance,False,0.8185,0.4407
